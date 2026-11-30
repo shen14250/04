@@ -1,0 +1,31 @@
+{
+  "_note": "字段字典、格式映射与去重判据（示例，不冒充正式案例结果）。result.json 按此结构产出。",
+  "citation_style_vocabulary": {
+    "numeric": "顺序编码制（正文上标 [1] 或 (1)）",
+    "author_year": "著者—出版年制（(Smith, 2020)）",
+    "footnote": "脚注制"
+  },
+  "merge_criteria": {
+    "same_doi": "同 DOI 必合并",
+    "same_arxiv_id": "同预印本编号必合并",
+    "normalized_title_match": "作者+年份+题名归一化后一致才合并",
+    "different_version": "预印本与正式版有实质差异时保留两条并标注"
+  },
+  "citation_map_example": {
+    "citation": "[7]",
+    "claim": "该催化剂在 300 K 下过电位降低 45 mV",
+    "position": "第 3 节第 2 段第 1 句",
+    "match": "direct"
+  },
+  "result_fields": {
+    "case_id": "<from /input/case.json>",
+    "status": "success | partial | failed",
+    "output_contract": {},
+    "manuscript": "<整理后的稿件>",
+    "references": [{"id": "", "authors": "", "title": "", "year": "", "journal": "", "doi": "", "vol": "", "pages": ""}],
+    "merges": [{"kept_id": "", "merged_ids": [], "merge_reason": "", "evidence": ""}],
+    "citation_map": [{"citation": "", "claim": "", "position": "", "match": ""}],
+    "issues": [{"item": "", "kind": "fabricated|mismatch|missing_field|unverifiable", "detail": ""}],
+    "sources": [], "uncertainty": [], "change_log": []
+  }
+}
