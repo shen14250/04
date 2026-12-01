@@ -1,0 +1,24 @@
+{
+  "_note": "完整结果骨架与去重判据，不是正式案例答案。",
+  "_citation_style_vocabulary": ["numeric", "author_year", "footnote"],
+  "_merge_criteria": {
+    "same_doi": "同 DOI 可合并",
+    "same_arxiv_id": "同预印本编号可合并",
+    "normalized_title_match": "作者、年份与题名归一化一致才合并",
+    "different_version": "实质版本不同则保留并说明"
+  },
+  "case_id": "<from /input/case.json>",
+  "status": "success | partial | failed",
+  "status_reason": "<完成范围与状态原因>",
+  "output_contract": {},
+  "manuscript": "<引用与编号已同步的完整修订稿>",
+  "references": [
+    {"id": "<更新后的引用 ID>", "authors": "<作者或 missing>", "title": "<题名>", "year": "<年份或 missing>", "journal": "<来源或 missing>", "doi": "<DOI 或 unknown>", "vol": "<卷期或 missing>", "pages": "<页码或 missing>"}
+  ],
+  "merges": [{"kept_id": "<保留条目>", "merged_ids": ["<被合并条目>"], "merge_reason": "<合并依据>", "evidence": "<DOI 或归一化字段证据>"}],
+  "citation_map": [{"citation": "<正文引用标记>", "claim": "<所支撑论断>", "position": "<具体正文位置>", "match": "direct | partial | mismatch | unverifiable"}],
+  "issues": [{"item": "<问题条目或位置>", "kind": "fabricated | mismatch | missing_field | unverifiable", "detail": "<具体问题与处置>"}],
+  "sources": [{"path": "<实际稿件或文献库路径>", "how": "<读取或核验方式>"}],
+  "uncertainty": [{"item": "<无法核验项>", "why": "<原因>", "action": "<处置>"}],
+  "change_log": [{"time": "<ISO 时间>", "what": "<改动>", "why": "<原因>"}]
+}
